@@ -11,7 +11,7 @@ pipeline {
       steps {
         echo 'build stage executed successfully'
         writeFile file: 'build-info.txt',text: 'Build completed successfully'
-        archieveArtifacts(artifacts: 'build-info.txt', fingerprint: true)
+        archiveArtifacts artifacts: 'build-info.txt', fingerpribt: true
       }
     }
     stage('finish') {
